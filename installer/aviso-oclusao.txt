@@ -1,0 +1,20 @@
+﻿AVISO IMPORTANTE - leia antes de usar
+
+Quando uma janela do navegador fica totalmente coberta por outra, o navegador pode parar de desenhar o video dela. No Parelha, a imagem fica borrada, parada ou preta.
+
+Como evitar: ao abrir o Parelha aparece uma janela grande "Aviso importante", com uma aba para cada navegador (Chrome, Edge, Brave, Opera e Firefox). Ela tambem fica no botao "Aviso importante" do Parelha.
+
+CHROME (testado no Chrome 135 com videos do YouTube):
+1. Feche TODAS as janelas do Chrome.
+2. No aviso do Parelha, aba Chrome, clique em "Ajustar meus atalhos do Chrome". Isso acrescenta as opcoes abaixo ao destino dos seus atalhos do Chrome. Voce pode desfazer a qualquer momento no botao "Desfazer".
+
+   --disable-features=CalculateNativeWinOcclusion --disable-backgrounding-occluded-windows
+
+3. Abra o Chrome por um desses atalhos. Se outro programa abrir o Chrome (por exemplo, ao clicar num link) com o Chrome fechado, as opcoes nao sao usadas.
+4. Recomendado: deixe a aceleracao de hardware do Chrome DESLIGADA (chrome://settings/system).
+
+EDGE, BRAVE, OPERA e FIREFOX: o passo a passo esta no aviso do Parelha. Esses navegadores NAO foram testados.
+
+EM QUALQUER NAVEGADOR: abra cada transmissao em uma janela SEPARADA (nao em abas) e maximize as janelas. Nao minimize.
+
+O instalador NAO altera o seu navegador. O Parelha so altera algo se voce clicar no botao do Chrome. Sem garantia: so YouTube e Netflix foram testados; Prime Video e SKY nao.

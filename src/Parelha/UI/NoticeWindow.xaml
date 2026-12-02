@@ -1,0 +1,42 @@
+<Window x:Class="Parelha.UI.NoticeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:res="clr-namespace:Parelha.Resources"
+        Title="Parelha — Aviso importante" Width="860" Height="780" MinWidth="640" MinHeight="540"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False" Background="#FF1E1E1E">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#FFC62828" Padding="24,18">
+            <StackPanel>
+                <TextBlock Text="{x:Static res:Strings.NoticeBanner}" Foreground="White" FontSize="40" FontWeight="Black" />
+                <TextBlock Text="{x:Static res:Strings.NoticeSubtitle}" Foreground="#FFFFE0E0" FontSize="17" Margin="0,4,0,0" TextWrapping="Wrap" />
+            </StackPanel>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="24,16">
+            <StackPanel>
+                <TextBlock Text="{x:Static res:Strings.NoticeProblem}" Foreground="#FFEEEEEE" FontSize="15" TextWrapping="Wrap" />
+
+                <TextBlock Text="{x:Static res:Strings.NoticePickBrowser}" Foreground="#FFFFCC66" FontSize="16" FontWeight="SemiBold" Margin="0,18,0,8" TextWrapping="Wrap" />
+                <TabControl x:Name="Tabs" Padding="14" />
+
+                <TextBlock Text="{x:Static res:Strings.NoticeCommon}" Foreground="#FFEEEEEE" FontSize="14" TextWrapping="Wrap" Margin="0,16,0,0" />
+                <TextBlock Text="{x:Static res:Strings.NoticeFooter}" Foreground="#FFBBBBBB" FontSize="13" TextWrapping="Wrap" Margin="0,14,0,0" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Background="#FF2A2A2A" Padding="24,12">
+            <DockPanel>
+                <Button x:Name="OkButton" DockPanel.Dock="Right" Content="{x:Static res:Strings.NoticeOk}" IsDefault="True"
+                        Click="OkButton_Click" Padding="28,8" FontWeight="Bold" FontSize="15" />
+                <CheckBox x:Name="DontShowCheck" Content="{x:Static res:Strings.NoticeDontShow}" Foreground="#FFDDDDDD"
+                          VerticalAlignment="Center" Margin="0,0,16,0" />
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>
